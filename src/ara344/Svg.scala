@@ -12,9 +12,9 @@ object Svg:
   def gerarGraficoSvg(): String =
     val pontos = ElipticaModP.pontosAfins(A, B, P).toSet
     val total = ElipticaModP.contagem(A, B, P)
-    val origemX = 90
-    val origemY = 350
-    val passo = 32
+    val origemX = 244
+    val origemY = 360
+    val passo = 17
     val sb = new StringBuilder
     sb ++= "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"430\" viewBox=\"0 0 760 430\">\n"
     sb ++= "  <rect width=\"760\" height=\"430\" fill=\"#0d1117\"/>\n"
