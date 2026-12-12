@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430">
+  <rect width="760" height="430" fill="#0d1117"/>
+  <text x="380" y="40" fill="#e6edf3" font-family="monospace" font-size="21" font-weight="bold" text-anchor="middle">E: y² = x³ - x sobre F₁₇</text>
+  <text x="380" y="66" fill="#8b949e" font-family="monospace" font-size="14" text-anchor="middle">15 pontos afins + o ponto no infinito = #E(F₁₇) = 16</text>
+  <line x1="244" y1="88" x2="244" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="261" y1="88" x2="261" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="278" y1="88" x2="278" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="295" y1="88" x2="295" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="312" y1="88" x2="312" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="329" y1="88" x2="329" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="346" y1="88" x2="346" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="363" y1="88" x2="363" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="380" y1="88" x2="380" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="397" y1="88" x2="397" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="414" y1="88" x2="414" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="431" y1="88" x2="431" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="448" y1="88" x2="448" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="465" y1="88" x2="465" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="482" y1="88" x2="482" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="499" y1="88" x2="499" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="516" y1="88" x2="516" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="360" x2="516" y2="360" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="343" x2="516" y2="343" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="326" x2="516" y2="326" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="309" x2="516" y2="309" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="292" x2="516" y2="292" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="275" x2="516" y2="275" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="258" x2="516" y2="258" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="241" x2="516" y2="241" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="224" x2="516" y2="224" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="207" x2="516" y2="207" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="190" x2="516" y2="190" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="173" x2="516" y2="173" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="156" x2="516" y2="156" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="139" x2="516" y2="139" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="122" x2="516" y2="122" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="105" x2="516" y2="105" stroke="#21262d" stroke-width="1"/>
+  <line x1="244" y1="88" x2="516" y2="88" stroke="#21262d" stroke-width="1"/>
+  <circle cx="244" cy="360" r="7" fill="#3fb950"/>
+  <circle cx="261" cy="360" r="7" fill="#3fb950"/>
+  <circle cx="312" cy="309" r="7" fill="#58a6ff"/>
+  <circle cx="312" cy="122" r="7" fill="#58a6ff"/>
+  <circle cx="329" cy="343" r="7" fill="#58a6ff"/>
+  <circle cx="329" cy="88" r="7" fill="#58a6ff"/>
+  <circle cx="363" cy="224" r="7" fill="#58a6ff"/>
+  <circle cx="363" cy="207" r="7" fill="#58a6ff"/>
+  <circle cx="414" cy="326" r="7" fill="#58a6ff"/>
+  <circle cx="414" cy="105" r="7" fill="#58a6ff"/>
+  <circle cx="448" cy="292" r="7" fill="#58a6ff"/>
+  <circle cx="448" cy="139" r="7" fill="#58a6ff"/>
+  <circle cx="465" cy="275" r="7" fill="#58a6ff"/>
+  <circle cx="465" cy="156" r="7" fill="#58a6ff"/>
+  <circle cx="516" cy="360" r="7" fill="#3fb950"/>
+  <text x="244" y="386" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">0</text>
+  <text x="516" y="386" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">x = 16</text>
+  <text x="226" y="364" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">0</text>
+  <text x="226" y="92" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">16</text>
+  <text x="380" y="414" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">ARA 344 — Geometria Algébrica em Scala · verde: pontos de ordem 2 (y = 0)</text>
+</svg>
