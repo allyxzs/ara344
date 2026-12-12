@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Instalar o Scala 3.5.2
+        run: |
+          curl -fsSL -o /tmp/scala3.tar.gz \
+            https://github.com/scala/scala3/releases/download/3.5.2/scala3-3.5.2.tar.gz
+          mkdir -p "$HOME/scala3"
+          tar xzf /tmp/scala3.tar.gz -C "$HOME/scala3" --strip-components=1
+          echo "SCALA_HOME=$HOME/scala3" >> "$GITHUB_ENV"
+      - name: Testes
+        run: |
+          chmod +x bin/ara344
+          make test
+      - name: Build
+        run: make build
+      - name: Versão e demo
+        run: |
+          ./bin/ara344 --version
+          ./bin/ara344 demo
+      - name: grafico.svg determinístico
+        run: |
+          mkdir -p build/tools-classes
+          "$SCALA_HOME/bin/scalac" -encoding UTF-8 -cp build/classes \
+            -d build/tools-classes tools/GerarSvg.scala
+          java -Dfile.encoding=UTF-8 \
+            -cp "build/classes:build/tools-classes:$SCALA_HOME/lib/*" \
+            ara344tools.GerarSvg
+          git diff --exit-code assets/grafico.svg
