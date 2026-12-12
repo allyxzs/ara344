@@ -1,0 +1,29 @@
+#!/bin/sh
+# Lançador do ARA 344 — Geometria Algébrica em Scala.
+# Compila para build/classes na primeira execução (ou quando alguma
+# fonte muda) e roda com o java. Variáveis: SCALAC, JAVA, SCALA_HOME
+# (pasta com bin/scalac e lib/*.jar) ou SCALA_LIB (pasta dos jars).
+set -e
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+cd "$DIR"
+SCALAC_BIN="${SCALAC:-scalac}"
+JAVA_BIN="${JAVA:-java}"
+if [ -n "$SCALA_HOME" ]; then
+  SCALAC_BIN="$SCALA_HOME/bin/scalac"
+  SCALA_LIB="${SCALA_LIB:-$SCALA_HOME/lib}"
+fi
+if ! command -v "$SCALAC_BIN" >/dev/null 2>&1; then
+  echo "Erro: scalac não encontrado (procurei por \"$SCALAC_BIN\")." >&2
+  echo "Instale o Scala 3 (https://www.scala-lang.org/download/) ou aponte SCALA_HOME para ele." >&2
+  exit 1
+fi
+if [ -z "$SCALA_LIB" ]; then
+  SCALA_LIB="$(dirname -- "$(command -v "$SCALAC_BIN")")/../lib"
+fi
+CLASSES="build/classes"
+if [ ! -f "$CLASSES/ara344/Main.class" ] || \
+   [ -n "$(find src -name '*.scala' -newer "$CLASSES/ara344/Main.class" -print -quit 2>/dev/null)" ]; then
+  mkdir -p "$CLASSES"
+  "$SCALAC_BIN" -encoding UTF-8 -d "$CLASSES" src/ara344/*.scala
+fi
+exec "$JAVA_BIN" -Dfile.encoding=UTF-8 -cp "$CLASSES:$SCALA_LIB/*" ara344.Main "$@"
